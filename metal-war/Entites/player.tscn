@@ -1,0 +1,300 @@
+[gd_scene load_steps=40 format=3 uid="uid://gihtwetr670j"]
+
+[ext_resource type="Script" uid="uid://ddej5oodg0f4k" path="res://scripsts/player.gd" id="1_71hdn"]
+[ext_resource type="Texture2D" uid="uid://bsjjw6sgb8x7q" path="res://sprites/1 - Diego/Idle (32 x 48).png" id="2_2b0ls"]
+[ext_resource type="Texture2D" uid="uid://dyjejqqx0rf0t" path="res://sprites/1 - Diego/Jump (32 x 48).png" id="2_mmim8"]
+[ext_resource type="Texture2D" uid="uid://dwypmcwwobfm8" path="res://sprites/1 - Diego/Shooting_while_standing (48 x 48).png" id="3_ajken"]
+[ext_resource type="Texture2D" uid="uid://b0qivmsl2or24" path="res://sprites/1 - Diego/Shooting_while_running (48 x 48).png" id="3_d4eym"]
+[ext_resource type="Texture2D" uid="uid://yo0dsgo31v63" path="res://sprites/1 - Diego/Running (32 x 48).png" id="3_osyq5"]
+[ext_resource type="Texture2D" uid="uid://cja4j4iygktae" path="res://sprites/1 - Diego/Hurt (32 x 48).png" id="4_d4eym"]
+[ext_resource type="Texture2D" uid="uid://bknrwfrtisw5g" path="res://sprites/1 - Diego/Shooting_while_jumping (48 x 48).png" id="5_bvjtg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d4eym"]
+atlas = ExtResource("3_osyq5")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bvjtg"]
+atlas = ExtResource("3_osyq5")
+region = Rect2(32, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_36eou"]
+atlas = ExtResource("3_osyq5")
+region = Rect2(64, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lympe"]
+atlas = ExtResource("3_osyq5")
+region = Rect2(96, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u2ydl"]
+atlas = ExtResource("3_osyq5")
+region = Rect2(128, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ph0r1"]
+atlas = ExtResource("3_osyq5")
+region = Rect2(160, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c2w6b"]
+atlas = ExtResource("3_d4eym")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ijapp"]
+atlas = ExtResource("3_d4eym")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rnufp"]
+atlas = ExtResource("3_d4eym")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rlspi"]
+atlas = ExtResource("3_d4eym")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5rull"]
+atlas = ExtResource("3_d4eym")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m6y3p"]
+atlas = ExtResource("3_d4eym")
+region = Rect2(240, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xloph"]
+atlas = ExtResource("3_ajken")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8x82k"]
+atlas = ExtResource("3_ajken")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1n0v"]
+atlas = ExtResource("3_ajken")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gedaf"]
+atlas = ExtResource("5_bvjtg")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8od3a"]
+atlas = ExtResource("5_bvjtg")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ocnb5"]
+atlas = ExtResource("5_bvjtg")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_osyq5"]
+atlas = ExtResource("2_2b0ls")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mmim8"]
+atlas = ExtResource("2_2b0ls")
+region = Rect2(32, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u854l"]
+atlas = ExtResource("2_2b0ls")
+region = Rect2(64, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ajken"]
+atlas = ExtResource("2_2b0ls")
+region = Rect2(96, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ebgl"]
+atlas = ExtResource("2_mmim8")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d4eym"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d4eym")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bvjtg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_36eou")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lympe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u2ydl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ph0r1")
+}],
+"loop": true,
+"name": &"Andar",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c2w6b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ijapp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rnufp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rlspi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5rull")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m6y3p")
+}],
+"loop": true,
+"name": &"AtaqueAndando",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_xloph")
+}, {
+"duration": 0.2,
+"texture": SubResource("AtlasTexture_8x82k")
+}, {
+"duration": 0.2,
+"texture": SubResource("AtlasTexture_c1n0v")
+}],
+"loop": true,
+"name": &"AtaqueParado",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gedaf")
+}, {
+"duration": 0.2,
+"texture": SubResource("AtlasTexture_8od3a")
+}, {
+"duration": 0.2,
+"texture": SubResource("AtlasTexture_ocnb5")
+}],
+"loop": true,
+"name": &"AtaquePulando",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_d4eym")
+}],
+"loop": true,
+"name": &"Morrer",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_osyq5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mmim8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u854l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ajken")
+}],
+"loop": true,
+"name": &"Parado",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ebgl")
+}],
+"loop": true,
+"name": &"Pulo",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_74vpl"]
+radius = 7.0
+height = 36.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bvjtg"]
+radius = 9.0
+height = 38.0
+
+[sub_resource type="Theme" id="Theme_bvjtg"]
+
+[sub_resource type="Gradient" id="Gradient_bvjtg"]
+offsets = PackedFloat32Array(0.2936508, 0.47619048)
+colors = PackedColorArray(0.20246562, 0.22148757, 0.22954814, 1, 0.20246562, 0.22148757, 0.22954814, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_36eou"]
+gradient = SubResource("Gradient_bvjtg")
+width = 100
+height = 10
+
+[sub_resource type="Gradient" id="Gradient_lympe"]
+offsets = PackedFloat32Array(0.47619048)
+colors = PackedColorArray(0.46666667, 1, 0.41960785, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_u2ydl"]
+gradient = SubResource("Gradient_lympe")
+width = 100
+height = 10
+
+[node name="Player" type="CharacterBody2D" groups=["Player"]]
+script = ExtResource("1_71hdn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 1
+position = Vector2(4, -7)
+sprite_frames = SubResource("SpriteFrames_d4eym")
+animation = &"Andar"
+autoplay = "Parado"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, -1)
+shape = SubResource("CapsuleShape2D_74vpl")
+
+[node name="EnemyDetector" type="RayCast2D" parent="."]
+position = Vector2(4, 6)
+target_position = Vector2(150, 0)
+collision_mask = 4
+
+[node name="Camera2D" type="Camera2D" parent="."]
+limit_left = 0
+limit_top = 0
+limit_bottom = 200
+position_smoothing_enabled = true
+
+[node name="Hitbox" type="Area2D" parent="." groups=["Player"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+position = Vector2(1, -3)
+shape = SubResource("CapsuleShape2D_bvjtg")
+debug_color = Color(0.956305, 0, 0.541212, 0.419608)
+
+[node name="BalaPosicaoInicialPlayer" type="Node2D" parent="."]
+position = Vector2(18, 2)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="HealthBar" type="TextureProgressBar" parent="CanvasLayer"]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 276.0
+offset_bottom = 32.0
+theme = SubResource("Theme_bvjtg")
+max_value = 5.0
+value = 5.0
+texture_under = SubResource("GradientTexture2D_36eou")
+texture_progress = SubResource("GradientTexture2D_u2ydl")
+
+[node name="Label" type="Label" parent="CanvasLayer/HealthBar"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = -23.0
+offset_right = 43.0
+text = "5 ❤️"
+
+[node name="Timer" type="Timer" parent="."]
+one_shot = true
+
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]

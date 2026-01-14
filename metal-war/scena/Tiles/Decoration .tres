@@ -1,0 +1,79 @@
+[gd_resource type="TileSet" load_steps=7 format=3 uid="uid://dbu13nlb64wbs"]
+
+[ext_resource type="Texture2D" uid="uid://cvnx3f5ybe0wx" path="res://sprites/Seasonal Tilesets/Seasonal Tilesets/4 - Winter World/Winter_entities (16 x 16).png" id="1_t58ho"]
+[ext_resource type="Texture2D" uid="uid://btm5v11qp2gem" path="res://sprites/Seasonal Tilesets/Seasonal Tilesets/2 - Autumn Forest/Autumn_entities (16 x 16).png" id="2_y4mtr"]
+[ext_resource type="Texture2D" uid="uid://dvjxhi0aten3r" path="res://sprites/Seasonal Tilesets/Seasonal Tilesets/5 - Misc. universal tiles/House (112 x 96).png" id="3_pa7y4"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5ktdm"]
+texture = ExtResource("1_t58ho")
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+1:5/0 = 0
+1:5/0/z_index = 2
+3:5/0 = 0
+3:5/0/z_index = 3
+4:5/0 = 0
+4:5/0/z_index = 3
+9:3/0 = 0
+12:3/0 = 0
+1:1/size_in_atlas = Vector2i(3, 3)
+1:1/0 = 0
+5:1/size_in_atlas = Vector2i(3, 3)
+5:1/0 = 0
+5:1/0/z_index = 2
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6xwx3"]
+texture = ExtResource("2_y4mtr")
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+17:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+17:3/0 = 0
+18:3/0 = 0
+14:4/0 = 0
+16:4/0 = 0
+18:4/0 = 0
+1:5/0 = 0
+3:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wys2u"]
+texture = ExtResource("3_pa7y4")
+0:0/size_in_atlas = Vector2i(7, 6)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 8)
+0:0/0/z_index = -1
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_5ktdm")
+sources/2 = SubResource("TileSetAtlasSource_6xwx3")
+sources/3 = SubResource("TileSetAtlasSource_wys2u")
